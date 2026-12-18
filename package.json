@@ -1,0 +1,11 @@
+{
+  "name": "table-keyboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Type on a plain table: a camera watches your fingers on an imaginary MacBook Pro 14 keyboard.",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "node tests/unit.js && node tests/sim.js",
+    "test:browser": "node tests/browser.js"
+  }
+}
